@@ -452,7 +452,7 @@ Initiates a new shape sprite.
   Triangulates the polygon, then starts the displaying of the polygon.
 
 - show  
-  `show( time, modifierTable )`  
+  `show( modifierTable )`  
   | Parameter | Type | |
   | --------- | -------- | -------------------------------------------------- |
   | modifierTable | `ModifierTable.Rect \| ModifierTable.Tri \| ModifierTable.Line` | -- Table with the points' coordinates and other properties. Cannot be nil. |
